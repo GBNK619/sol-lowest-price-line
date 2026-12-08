@@ -1,0 +1,9 @@
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const line = "SOL bottoms at $55.00 in the next 24 hours: a pre-Fed flush breaks $59 support, then dip-buyers front-run Wednesday's decision and reload at the round number.";
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? 'output';
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), line, 'utf8');
+
